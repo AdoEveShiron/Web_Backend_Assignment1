@@ -52,4 +52,4 @@ Unknown paths return 404; a known path with an unsupported method returns 405 wi
 
 ## AI usage statement
 
-AI tools were used only as an assistant. I used an AI assistant (Claude by Anthropic) to review my project against the assignment requirements, to find and fix errors in my code (for example, handling of a malformed URL in the router), and to help word this README. The project structure, the implementation and the design decisions are my own, and I tested the API myself and can explain every part of the code.
+AI tools were used only as an assistant. I used an AI assistant (Claude by Anthropic) to review my project against the assignment requirements, to find and fix errors in my code (for example, handling of a malformed URL in the router), and to help word this README. The project structure, the implementation and the design decisions are my own, and I tested the API myself.
